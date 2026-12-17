@@ -972,7 +972,11 @@ html.a11y-contrast .hero h1 span{color:#ffe09a!important}
   const holiday=document.getElementById('alkis-holiday');
   if(!holiday)return;
   const end=new Date('2027-01-04T06:00:00+01:00');
-  if(new Date()<end)holiday.hidden=false;
+  const remaining=end.getTime()-Date.now();
+  if(remaining>0){
+    holiday.hidden=false;
+    window.setTimeout(()=>{holiday.hidden=true;},remaining);
+  }
 })();
 </script>
 
