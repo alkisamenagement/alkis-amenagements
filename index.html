@@ -651,6 +651,18 @@ html.a11y-contrast .hero h1 span{color:#ffe09a!important}
 .alkis-review-count{color:var(--muted);font-size:.8rem;font-variant-numeric:tabular-nums}
 @media(max-width:680px){.alkis-review-card{padding:18px 17px;min-height:200px}.alkis-reviews-head{align-items:flex-start}.alkis-review-arrow{width:38px;height:38px}}
 @media(prefers-reduced-motion:reduce){.alkis-review-track{transition:none}}
+
+/* Fêtes de fin d'année — décor léger et encart congés, masqués automatiquement à la reprise */
+.alkis-holiday[hidden]{display:none!important}
+.alkis-holiday{background:var(--navy);color:var(--white);border-bottom:1px solid rgba(255,255,255,.12)}
+.alkis-garland{position:relative;height:28px;display:flex;align-items:flex-start;justify-content:space-around;overflow:hidden;padding:0 10px}
+.alkis-garland::before{content:"";position:absolute;left:-2%;right:-2%;top:3px;height:12px;border-top:2px solid rgba(217,195,170,.75);border-radius:50%}
+.alkis-bulb{position:relative;z-index:1;width:10px;height:15px;margin-top:8px;border-radius:50% 50% 45% 45%;background:#D9C3AA;box-shadow:0 0 9px rgba(217,195,170,.8)}
+.alkis-bulb:nth-child(3n+2){background:#E7E2DB;box-shadow:0 0 9px rgba(231,226,219,.75)}
+.alkis-bulb:nth-child(3n){background:#A88B68;box-shadow:0 0 10px rgba(168,139,104,.85)}
+.alkis-holiday-note{padding:9px 18px 12px;text-align:center;font-size:.92rem;line-height:1.45;color:#F4EFE9}
+.alkis-holiday-note strong{color:#fff}
+@media(max-width:680px){.alkis-garland{height:24px}.alkis-bulb{width:8px;height:12px}.alkis-holiday-note{font-size:.84rem;padding:8px 14px 10px}}
 </style>
 <meta content="index,follow,max-image-preview:large" name="robots"/><meta content="#1A2B3C" name="theme-color"/><link href="https://alkis-amenagements.fr/" rel="canonical"/><link href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2712%27 fill=%27%231A2B3C%27/%3E%3Cpath d=%27M12 46 27 16h10l15 30H41l-3-7H26l-3 7H12zm18-16h4l-2-5-2 5z%27 fill=%27%23A88B68%27/%3E%3C/svg%3E" rel="icon" type="image/svg+xml"/><meta content="fr_FR" property="og:locale"/><meta content="website" property="og:type"/><meta content="Plaquiste &amp; peintre intérieur à Riec-sur-Bélon | ALKIS AMÉNAGEMENT" property="og:title"/><meta content="Plâtrerie, placo, peinture intérieure, isolation et agencement autour de Riec-sur-Bélon. Devis gratuit." property="og:description"/><meta content="https://alkis-amenagements.fr/" property="og:url"/><script type="application/ld+json">
   {
@@ -703,6 +715,10 @@ html.a11y-contrast .hero h1 span{color:#ffe09a!important}
   </script></head>
 <body>
 <a class="skip-link" href="#services">Aller au contenu</a>
+<div class="alkis-holiday" id="alkis-holiday" hidden>
+<div class="alkis-garland" aria-hidden="true"><span class="alkis-bulb"></span><span class="alkis-bulb"></span><span class="alkis-bulb"></span><span class="alkis-bulb"></span><span class="alkis-bulb"></span><span class="alkis-bulb"></span><span class="alkis-bulb"></span><span class="alkis-bulb"></span><span class="alkis-bulb"></span><span class="alkis-bulb"></span><span class="alkis-bulb"></span><span class="alkis-bulb"></span><span class="alkis-bulb"></span><span class="alkis-bulb"></span><span class="alkis-bulb"></span><span class="alkis-bulb"></span><span class="alkis-bulb"></span><span class="alkis-bulb"></span><span class="alkis-bulb"></span><span class="alkis-bulb"></span><span class="alkis-bulb"></span><span class="alkis-bulb"></span><span class="alkis-bulb"></span><span class="alkis-bulb"></span></div>
+<p class="alkis-holiday-note"><strong>Congés de fin d’année :</strong> ALKIS AMÉNAGEMENT sera fermé du 23 décembre au soir au 4 janvier au matin. Nous vous souhaitons de belles fêtes de fin d’année.</p>
+</div>
 <header>
 <div class="container nav-wrap">
 <a aria-label="ALKIS AMÉNAGEMENT - Accueil" class="brand" href="#top">
@@ -859,6 +875,7 @@ html.a11y-contrast .hero h1 span{color:#ffe09a!important}
 <div class="alkis-reviews-head"><h3>Avis de nos clients sur Google</h3><div class="alkis-review-controls" id="alkis-review-controls" hidden><button class="alkis-review-arrow" id="alkis-review-prev" type="button" aria-label="Avis précédent">&#8592;</button><span class="alkis-review-count" id="alkis-review-count" aria-live="polite"></span><button class="alkis-review-arrow" id="alkis-review-next" type="button" aria-label="Avis suivant">&#8594;</button></div></div>
 <div class="alkis-review-viewport" id="alkis-review-viewport" aria-label="Avis clients" role="region"><div class="alkis-review-track" id="alkis-review-track">
 <article class="alkis-review-card" aria-label="Avis de Famille LMLP, 5 étoiles sur 5"><div class="alkis-review-stars" aria-label="5 étoiles sur 5">★★★★★</div><blockquote class="alkis-review-quote">Nous avons fait appel à l'entreprise ALKIS pour les travaux de placo et d’isolation de nos deux dernières maisons et nous sommes très satisfaits du résultat. Un travail soigné et de belles finitions. Merci pour ces deux réalisations, nous recommandons !</blockquote><p class="alkis-review-author">Famille LMLP</p><p class="alkis-review-source">Avis Google authentique</p></article>
+<article class="alkis-review-card" aria-label="Avis de Thierry DIMET, 5 étoiles sur 5"><div class="alkis-review-stars" aria-label="5 étoiles sur 5">★★★★★</div><blockquote class="alkis-review-quote">Qualité et délais de réalisation remarquables. Sérieux, précis et convivial, propreté et tenue du chantier sont parfaits. Devis clair et maîtrisé, ce qui fait de cette entreprise l’un des meilleurs prestataires de notre région.</blockquote><p class="alkis-review-author">Thierry DIMET</p><p class="alkis-review-source">Avis Google authentique</p></article>
 <article class="alkis-review-card" aria-label="Avis de Elisabeth Faucon, 5 étoiles sur 5"><div class="alkis-review-stars" aria-label="5 étoiles sur 5">★★★★★</div><blockquote class="alkis-review-quote">Travaux parfaits. Sens du détail. Chantier très propre. M. Alkis est cordial et agréable. Je recommande</blockquote><p class="alkis-review-author">Elisabeth Faucon</p><p class="alkis-review-source">Avis Google authentique</p></article>
 <!-- Ajouter ici uniquement des avis Google authentiques, sans modifier leurs textes. Chaque nouvel avis est un article. -->
 </div></div></div></div></section><section class="contact-section" id="contact">
@@ -946,6 +963,16 @@ html.a11y-contrast .hero h1 span{color:#ffe09a!important}
  }));
  document.getElementById('a11y-reset').addEventListener('click',()=>{state={};apply()});
  apply();
+})();
+</script>
+
+<script>
+/* Décor de fêtes : affiché jusqu'à la reprise du 4 janvier 2027 à 06:00 (heure de Paris). */
+(function(){
+  const holiday=document.getElementById('alkis-holiday');
+  if(!holiday)return;
+  const end=new Date('2027-01-04T06:00:00+01:00');
+  if(new Date()<end)holiday.hidden=false;
 })();
 </script>
 
