@@ -7,7 +7,7 @@
   </url>
   <url>
     <loc>https://alkis-amenagements.fr/realisations.html</loc>
-    <lastmod>2026-08-28</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -43,6 +43,16 @@
   <url>
     <loc>https://alkis-amenagements.fr/chantier-placo-grande-hauteur.html</loc>
     <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://alkis-amenagements.fr/chantier-placo-quimper.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://alkis-amenagements.fr/chantier-placo-siniat-secteur-riec.html</loc>
+    <lastmod>2026-12-20</lastmod>
     <priority>0.6</priority>
   </url>
 </urlset>
