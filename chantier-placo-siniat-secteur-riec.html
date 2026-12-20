@@ -24,6 +24,14 @@ figure img{display:block;width:100%;height:auto}figcaption{padding:14px 18px;fon
 .secondary{background:var(--navy)}footer{background:var(--navy);color:#d8e1e8;text-align:center;padding:28px 16px}
 @media(max-width:850px){.gallery{grid-template-columns:1fr 1fr}.details{grid-template-columns:1fr}}
 @media(max-width:720px){nav{display:none}.nav img{width:80px}.gallery{grid-template-columns:1fr}.hero{padding:40px 0 32px}}
+
+.gallery-zoom{display:block;cursor:zoom-in}
+.gallery-zoom:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+#photo-viewer{padding:0;border:0;background:transparent;color:#fff;max-width:96vw;max-height:96dvh;overflow:visible}
+#photo-viewer::backdrop{background:rgba(0,0,0,.9)}
+#photo-viewer img{display:block;max-width:94vw;max-height:86dvh;width:auto;height:auto;object-fit:contain}
+#photo-viewer button{position:absolute;top:8px;right:8px;border:0;border-radius:50%;width:44px;height:44px;font:700 28px/1 system-ui;background:#fff;color:#182A3A;cursor:pointer;box-shadow:0 2px 8px #0005}
+#photo-viewer button:focus-visible{outline:3px solid var(--gold)}
 </style></head>
 <body><header><div class="container nav"><a href="index.html" aria-label="Retour à l'accueil ALKIS AMÉNAGEMENT"><img src="logo-alkis.png" alt="ALKIS AMÉNAGEMENT"></a><nav aria-label="Navigation"><a href="index.html#services">Prestations</a><a href="realisations.html">Réalisations</a><a href="index.html#contact">Contact</a></nav><a class="btn" href="index.html#contact">Devis gratuit</a></div></header>
 <section class="hero"><div class="container"><div class="kicker">Maison neuve • Secteur de Riec-sur-Bélon (29)</div><h1>Placo, plafonds acoustiques & aménagements sur mesure à Riec-sur-Bélon</h1><p>Un chantier intérieur à fort volume associant plaques Siniat, plafond acoustique perforé, raccords soignés autour des menuiseries et préparation des surfaces par bandes et joints.</p></div></section>
@@ -35,14 +43,14 @@ figure img{display:block;width:100%;height:auto}figcaption{padding:14px 18px;fon
 </div>
 
 <div class="gallery">
-<figure><img src="assets/images/chantier-riec-IMG_2180.webp" alt="Vue d’ensemble de la chambre avec tête de lit en placo et niches intégrées" width="1536" height="1152" loading="eager" decoding="async"><figcaption>Chambre en cours de finition, avec tête de lit en placo sur mesure et niches intégrées.</figcaption></figure>
-<figure><img src="assets/images/chantier-riec-IMG_2181.webp" alt="Vue intérieure du chantier de Riec-sur-Bélon avec plafonds en placo et grandes menuiseries" width="1536" height="1152" loading="lazy" decoding="async"><figcaption>Pièce de vie : plafonds, doublages et raccords autour des grandes ouvertures.</figcaption></figure>
-<figure><img src="assets/images/chantier-riec-IMG_2179.webp" alt="Tête de lit en placo avec bandes à joints et fenêtre K-Line" width="1536" height="1152" loading="lazy" decoding="async"><figcaption>Tête de lit sur mesure et préparation des joints avant peinture.</figcaption></figure>
-<figure><img src="assets/images/chantier-riec-IMG_2182.webp" alt="Détail des niches et de la tablette intégrées dans une cloison en placo" width="1536" height="1152" loading="lazy" decoding="async"><figcaption>Détail de l’agencement sur mesure en plaques de plâtre.</figcaption></figure>
-<figure><img src="assets/images/chantier-riec-IMG_2184.webp" alt="Autre vue de l’agencement en placo avec tablette et niches" width="1536" height="1152" loading="lazy" decoding="async"><figcaption>Vue complémentaire du travail des bandes et des niches.</figcaption></figure>
-<figure><img src="assets/images/chantier-riec-IMG_2183.webp" alt="Plaques de plâtre vertes et bandes à joints dans une pièce d’eau" width="1536" height="1152" loading="lazy" decoding="async"><figcaption>Pièce d’eau : plaques hydrofuges et préparation des joints.</figcaption></figure>
-<figure><img src="assets/images/chantier-riec-IMG_2177.webp" alt="Ossature métallique et isolation du plafond sur le chantier de Riec-sur-Bélon" width="1152" height="1536" loading="lazy" decoding="async"><figcaption>Préparation du plafond : isolation et ossature métallique.</figcaption></figure>
-<figure><img src="assets/images/chantier-riec-IMG_2178.webp" alt="Plaques acoustiques perforées Siniat Créabel en cours de pose au plafond" width="1152" height="1536" loading="lazy" decoding="async"><figcaption>Mise en œuvre des plaques acoustiques perforées Siniat Créabel.</figcaption></figure>
+<figure><a class="gallery-zoom" href="assets/images/chantier-riec-IMG_2180.webp" target="_blank" rel="noopener" aria-label="Agrandir la photo 1"><img src="assets/images/chantier-riec-IMG_2180.webp" alt="Vue d’ensemble de la chambre avec tête de lit en placo et niches intégrées" width="1536" height="1152" loading="eager" decoding="async"></a><figcaption>Chambre en cours de finition, avec tête de lit en placo sur mesure et niches intégrées.</figcaption></figure>
+<figure><a class="gallery-zoom" href="assets/images/chantier-riec-IMG_2181.webp" target="_blank" rel="noopener" aria-label="Agrandir la photo 2"><img src="assets/images/chantier-riec-IMG_2181.webp" alt="Vue intérieure du chantier de Riec-sur-Bélon avec plafonds en placo et grandes menuiseries" width="1536" height="1152" loading="lazy" decoding="async"></a><figcaption>Pièce de vie : plafonds, doublages et raccords autour des grandes ouvertures.</figcaption></figure>
+<figure><a class="gallery-zoom" href="assets/images/chantier-riec-IMG_2179.webp" target="_blank" rel="noopener" aria-label="Agrandir la photo 3"><img src="assets/images/chantier-riec-IMG_2179.webp" alt="Tête de lit en placo avec bandes à joints et fenêtre K-Line" width="1536" height="1152" loading="lazy" decoding="async"></a><figcaption>Tête de lit sur mesure et préparation des joints avant peinture.</figcaption></figure>
+<figure><a class="gallery-zoom" href="assets/images/chantier-riec-IMG_2182.webp" target="_blank" rel="noopener" aria-label="Agrandir la photo 4"><img src="assets/images/chantier-riec-IMG_2182.webp" alt="Détail des niches et de la tablette intégrées dans une cloison en placo" width="1536" height="1152" loading="lazy" decoding="async"></a><figcaption>Détail de l’agencement sur mesure en plaques de plâtre.</figcaption></figure>
+<figure><a class="gallery-zoom" href="assets/images/chantier-riec-IMG_2184.webp" target="_blank" rel="noopener" aria-label="Agrandir la photo 5"><img src="assets/images/chantier-riec-IMG_2184.webp" alt="Autre vue de l’agencement en placo avec tablette et niches" width="1536" height="1152" loading="lazy" decoding="async"></a><figcaption>Vue complémentaire du travail des bandes et des niches.</figcaption></figure>
+<figure><a class="gallery-zoom" href="assets/images/chantier-riec-IMG_2183.webp" target="_blank" rel="noopener" aria-label="Agrandir la photo 6"><img src="assets/images/chantier-riec-IMG_2183.webp" alt="Plaques de plâtre vertes et bandes à joints dans une pièce d’eau" width="1536" height="1152" loading="lazy" decoding="async"></a><figcaption>Pièce d’eau : plaques hydrofuges et préparation des joints.</figcaption></figure>
+<figure><a class="gallery-zoom" href="assets/images/chantier-riec-IMG_2177.webp" target="_blank" rel="noopener" aria-label="Agrandir la photo 7"><img src="assets/images/chantier-riec-IMG_2177.webp" alt="Ossature métallique et isolation du plafond sur le chantier de Riec-sur-Bélon" width="1152" height="1536" loading="lazy" decoding="async"></a><figcaption>Préparation du plafond : isolation et ossature métallique.</figcaption></figure>
+<figure><a class="gallery-zoom" href="assets/images/chantier-riec-IMG_2178.webp" target="_blank" rel="noopener" aria-label="Agrandir la photo 8"><img src="assets/images/chantier-riec-IMG_2178.webp" alt="Plaques acoustiques perforées Siniat Créabel en cours de pose au plafond" width="1152" height="1536" loading="lazy" decoding="async"></a><figcaption>Mise en œuvre des plaques acoustiques perforées Siniat Créabel.</figcaption></figure>
 </div>
 
 <div class="details">
@@ -56,4 +64,31 @@ figure img{display:block;width:100%;height:auto}figcaption{padding:14px 18px;fon
 
 <section class="cta"><h2>Un projet de plâtrerie ou de placo dans le Sud-Finistère ?</h2><p>ALKIS AMÉNAGEMENT réalise vos travaux de placo, doublage, plafonds, bandes et aménagement intérieur autour de Riec-sur-Bélon.</p><div class="links"><a class="btn secondary" href="platrerie-placo.html">Découvrir Plâtrerie & Placo</a><a class="btn" href="index.html#contact">Demander un devis gratuit</a></div></section>
 <p style="margin-top:25px"><a href="realisations.html">← Voir toutes nos réalisations</a></p>
-</main><footer>© 2026 ALKIS AMÉNAGEMENT — Riec-sur-Bélon</footer></body></html>
+</main><footer>© 2026 ALKIS AMÉNAGEMENT — Riec-sur-Bélon</footer>
+<dialog id="photo-viewer" aria-label="Photo agrandie">
+<button type="button" aria-label="Fermer la photo agrandie" autofocus>&times;</button>
+<img alt="">
+</dialog>
+<script>
+(() => {
+  const viewer = document.getElementById('photo-viewer');
+  if (!viewer || typeof viewer.showModal !== 'function') return;
+  const image = viewer.querySelector('img');
+  const close = viewer.querySelector('button');
+  let trigger;
+  document.querySelectorAll('.gallery-zoom').forEach(link => {
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+      event.preventDefault();
+      trigger = link;
+      image.src = link.href;
+      image.alt = link.querySelector('img').alt;
+      viewer.showModal();
+    });
+  });
+  close.addEventListener('click', () => viewer.close());
+  viewer.addEventListener('click', event => { if (event.target === viewer) viewer.close(); });
+  viewer.addEventListener('close', () => { image.removeAttribute('src'); if (trigger) trigger.focus(); });
+})();
+</script>
+</body></html>
